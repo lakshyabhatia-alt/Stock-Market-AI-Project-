@@ -18,7 +18,7 @@ To predict whether stock prices go UP or DOWN using machine learning.
 - Evaluation using accuracy and confusion matrix  
 
 ## 📈 Results
-- Model Accuracy: XX%
+- Model Accuracy: 56%
 - Energy stocks showed stronger performance during conflict  
 - Airline stocks were more volatile  
 
